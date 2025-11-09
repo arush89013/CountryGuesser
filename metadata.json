@@ -1,0 +1,5 @@
+{
+  "name": "Flag Guesser Game",
+  "description": "A simple game to test your knowledge of country flags. Guess the country from four options before the 6-second timer runs out and see how high you can score!",
+  "requestFramePermissions": []
+}
